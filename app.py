@@ -6,7 +6,7 @@ st.set_page_config(page_title="AIBEN Project Intelligence", page_icon="🏗️",
 
 st.title("🏗️ AIBEN PROJECT INTELLIGENCE")
 st.subheader("Project Cost Monitoring & Early-Warning Dashboard")
-st.warning("DEMO DATA ONLY: All figures are fictional and are not actual AIBEN financial records.")
+st.caption("AIBEN Properties | Project Financial Performance Dashboard")
 
 if "projects" not in st.session_state:
     st.session_state.projects = pd.DataFrame([
